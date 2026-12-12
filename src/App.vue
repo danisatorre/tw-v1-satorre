@@ -3,7 +3,9 @@ import Cabecera from './components/Cabecera.vue'
 import CuentaAtras from './components/CuentaAtras.vue'
 import Cartel from './components/Cartel.vue'
 import Programacion from './components/Programacion.vue'
-import { festival, artistas, programa } from './data/festival'
+import Entradas from './components/Entradas.vue'
+import PieDePagina from './components/PieDePagina.vue'
+import { festival, artistas, programa, entradas, redes } from './data/festival'
 </script>
 
 <template>
@@ -14,6 +16,8 @@ import { festival, artistas, programa } from './data/festival'
     <main>
       <Cartel :artistas="artistas" />
       <Programacion :programa="programa" />
+      <Entradas :entradas="entradas" />
     </main>
+    <PieDePagina :festival="festival" :redes="redes" />
   </div>
 </template>
