@@ -1,7 +1,8 @@
 <script setup>
 import Cabecera from './components/Cabecera.vue'
 import CuentaAtras from './components/CuentaAtras.vue'
-import { festival } from './data/festival'
+import Cartel from './components/Cartel.vue'
+import { festival, artistas } from './data/festival'
 </script>
 
 <template>
@@ -9,5 +10,8 @@ import { festival } from './data/festival'
     <Cabecera :festival="festival">
       <CuentaAtras :fecha="festival.fechaInicio" />
     </Cabecera>
+    <main>
+      <Cartel :artistas="artistas" />
+    </main>
   </div>
 </template>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#164e63"/></linearGradient></defs>
+<rect width="500" height="500" fill="url(#g)"/>
+<g fill="#fff" fill-opacity="0.9">
+<circle cx="230" cy="100" r="36"/><path d="M194 145 Q230 132 266 151 L282 276 L254 286 L249 365 L219 365 L214 257 L199 365 L169 365 L187 245 L172 282 L147 268 L173 164Z"/>
+<path d="M270 168 Q300 183 304 215 L300 276 Q298 305 323 314 Q347 322 353 345 Q358 366 337 375 Q316 384 302 368 Q290 355 300 340 Q309 327 326 335 Q337 340 333 350 Q328 361 319 354 Q313 350 319 345 Q325 342 328 348 Q331 339 320 336 Q305 333 299 349 Q293 367 312 381 Q340 400 365 377 Q389 354 368 326 Q355 309 330 303 Q315 299 318 278 L321 218 Q321 178 280 154Z"/>
+<circle cx="303" cy="218" r="6"/><circle cx="303" cy="247" r="6"/><circle cx="315" cy="275" r="6"/><path d="M169 365 L201 365 L192 432 L160 432Z M219 365 L251 365 L267 432 L235 432Z"/>
+</g>
+<text x="250" y="465" font-family="Arial, sans-serif" font-size="0" fill="#fff" text-anchor="middle"></text>
+</svg>
