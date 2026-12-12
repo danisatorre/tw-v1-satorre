@@ -22,7 +22,7 @@ defineProps({
           </a>
         </li>
       </ul>
-      <p class="text-sm text-slate-500">© {{ festival.edicion }} · Proyecto de clase</p>
+      <p class="text-sm text-slate-500">© {{ festival.edicion }} · Dani Satorre</p>
     </div>
   </footer>
 </template>
