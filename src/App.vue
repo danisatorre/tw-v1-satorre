@@ -2,7 +2,8 @@
 import Cabecera from './components/Cabecera.vue'
 import CuentaAtras from './components/CuentaAtras.vue'
 import Cartel from './components/Cartel.vue'
-import { festival, artistas } from './data/festival'
+import Programacion from './components/Programacion.vue'
+import { festival, artistas, programa } from './data/festival'
 </script>
 
 <template>
@@ -12,6 +13,7 @@ import { festival, artistas } from './data/festival'
     </Cabecera>
     <main>
       <Cartel :artistas="artistas" />
+      <Programacion :programa="programa" />
     </main>
   </div>
 </template>
